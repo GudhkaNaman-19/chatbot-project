@@ -1,6 +1,6 @@
 import dayjs from 'dayjs';
 import robotProfileImage from '../assets/robot.png';
-import userProfileImage from '../assets/user-1.png';
+import userProfileImage from '../assets/user.png';
 import './ChatMessage.css';
 
 export function ChatMessage({message, sender, timestamp}){
