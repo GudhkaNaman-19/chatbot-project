@@ -1,12 +1,22 @@
-.app-container{
+.app-container {
+  width: 100%;
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
   height: 100vh;
+  height: 100dvh;
   display: flex;
   flex-direction: column;
+  padding: 0 15px;
 }
-p{
+
+p {
   text-align: center;
   color: gray;
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    padding: 0 10px;
+  }
 }

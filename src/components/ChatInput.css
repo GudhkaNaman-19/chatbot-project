@@ -1,30 +1,56 @@
-.chat-input-container{
+.chat-input-container {
   display: flex;
+  gap: 10px;
   margin-bottom: 60px;
+  flex-shrink: 0;
 }
-.chat-input{
+
+.chat-input {
   padding: 12px 15px;
   border-radius: 10px;
   border-width: 1px;
-  font-size: 15px;
-  flex-grow: 1;
+  font-size: 16px;
+  flex: 1;
+  min-width: 0;
 }
-.send-button, .clear-button {
+
+.send-button,
+.clear-button {
   padding: 12px 20px;
-  margin-left: 10px;
   border: none;
   border-radius: 10px;
   font-size: 15px;
   cursor: pointer;
+  flex-shrink: 0;
 }
+
 .send-button {
   background-color: rgb(25, 135, 84);
   color: white;
 }
+
 .clear-button {
   background-color: rgb(230, 230, 230);
 }
-.loading-spinner{
+
+.loading-spinner {
   height: 40px;
   margin: -15px;
+}
+
+@media (max-width: 480px) {
+  .chat-input-container {
+    gap: 6px;
+    margin-bottom: 15px;
+  }
+
+  .chat-input {
+    padding: 10px;
+  }
+
+  .send-button,
+  .clear-button {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
 }

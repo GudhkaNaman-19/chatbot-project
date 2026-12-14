@@ -40,7 +40,7 @@ function App(){
 
   return(
     <div className="app-container"> 
-      <p>
+      <p className="welcome-message">
         {
           chatMessages.length === 0
             ? 'Welcome to the chatbot project! Send a message using the textbox below.'
